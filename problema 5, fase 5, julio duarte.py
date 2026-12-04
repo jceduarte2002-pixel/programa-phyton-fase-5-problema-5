@@ -4,10 +4,10 @@
 
 # Matriz con cuatro recursos y horas de lunes a viernes
 recursos = [
-    ["Ana Garcia", 8, 8, 8, 8, 8],
-    ["Luis Perez", 9, 9, 8, 8, 8],
-    ["Marta Lopez", 7, 7, 8, 7, 7],
-    ["Carlos Ruiz", 10, 9, 9, 8, 8]
+    ["Ana Garcia", 8, 8, 8, 8, 9],
+    ["Luis Perez", 8, 8, 8, 8, 8],
+    ["Marta Lopez", 7, 8, 7, 8, 8],
+    ["Carlos Ruiz", 10, 9, 8, 9, 8]
 ]
 
 # Funcion para calcular y clasificar las horas
